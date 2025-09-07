@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Registration Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="page-header">
+            <h1>Modern Registration Form</h1>
+        </header>
+        
+        <main class="form-container">
+            <div class="form-header">
+                <h2>Student Registration Form</h2>
+            </div>
+            
+            <form class="registration-form">
+                <!-- Personal Information -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" name="firstName" placeholder="Enter first name">
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" name="lastName" placeholder="Enter last name">
+                    </div>
+                </div>
+
+                <!-- Date of Birth -->
+                <div class="form-group">
+                    <label>Date of Birth</label>
+                    <div class="date-row">
+                        <select name="day">
+                            <option value="">Day</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                            <option value="13">13</option>
+                            <option value="14">14</option>
+                            <option value="15">15</option>
+                            <option value="16">16</option>
+                            <option value="17">17</option>
+                            <option value="18">18</option>
+                            <option value="19">19</option>
+                            <option value="20">20</option>
+                            <option value="21">21</option>
+                            <option value="22">22</option>
+                            <option value="23">23</option>
+                            <option value="24">24</option>
+                            <option value="25">25</option>
+                            <option value="26">26</option>
+                            <option value="27">27</option>
+                            <option value="28">28</option>
+                            <option value="29">29</option>
+                            <option value="30">30</option>
+                            <option value="31">31</option>
+                        </select>
+                        <select name="month">
+                            <option value="">Month</option>
+                            <option value="1">January</option>
+                            <option value="2">February</option>
+                            <option value="3">March</option>
+                            <option value="4">April</option>
+                            <option value="5">May</option>
+                            <option value="6">June</option>
+                            <option value="7">July</option>
+                            <option value="8">August</option>
+                            <option value="9">September</option>
+                            <option value="10">October</option>
+                            <option value="11">November</option>
+                            <option value="12">December</option>
+                        </select>
+                        <select name="year">
+                            <option value="">Year</option>
+                            <option value="2010">2010</option>
+                            <option value="2009">2009</option>
+                            <option value="2008">2008</option>
+                            <option value="2007">2007</option>
+                            <option value="2006">2006</option>
+                            <option value="2005">2005</option>
+                            <option value="2004">2004</option>
+                            <option value="2003">2003</option>
+                            <option value="2002">2002</option>
+                            <option value="2001">2001</option>
+                            <option value="2000">2000</option>
+                            <option value="1999">1999</option>
+                            <option value="1998">1998</option>
+                            <option value="1997">1997</option>
+                            <option value="1996">1996</option>
+                            <option value="1995">1995</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email ID</label>
+                        <input type="email" id="email" name="email" placeholder="Enter email address">
+                    </div>
+                    <div class="form-group">
+                        <label for="mobile">Mobile Number</label>
+                        <input type="tel" id="mobile" name="mobile" placeholder="Enter 10-digit mobile number">
+                    </div>
+                </div>
+
+                <!-- Gender -->
+                <div class="form-group">
+                    <label>Gender</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="male">
+                            <span class="radio-custom"></span>
+                            Male
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="female">
+                            <span class="radio-custom"></span>
+                            Female
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Address -->
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea id="address" name="address" rows="3" placeholder="Enter your full address"></textarea>
+                </div>
+
+                <!-- Location Details -->
+                <div class="form-row-three">
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city" placeholder="Enter city">
+                    </div>
+                    <div class="form-group">
+                        <label for="pinCode">PIN Code</label>
+                        <input type="text" id="pinCode" name="pinCode" placeholder="Enter 6-digit PIN code">
+                    </div>
+                    <div class="form-group">
+                        <label for="state">State</label>
+                        <input type="text" id="state" name="state" placeholder="Enter state">
+                    </div>
+                </div>
+
+                <!-- Country -->
+                <div class="form-group">
+                    <label for="country">Country</label>
+                    <select id="country" name="country">
+                        <option value="">Select country</option>
+                        <option value="india">India</option>
+                        <option value="usa">United States</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="canada">Canada</option>
+                        <option value="australia">Australia</option>
+                        <option value="germany">Germany</option>
+                        <option value="france">France</option>
+                        <option value="japan">Japan</option>
+                        <option value="china">China</option>
+                        <option value="brazil">Brazil</option>
+                    </select>
+                </div>
+
+                <!-- Hobbies -->
+                <div class="form-group">
+                    <label>Hobbies</label>
+                    <div class="checkbox-grid">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hobbies" value="drawing">
+                            <span class="checkbox-custom"></span>
+                            Drawing
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hobbies" value="singing">
+                            <span class="checkbox-custom"></span>
+                            Singing
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hobbies" value="dancing">
+                            <span class="checkbox-custom"></span>
+                            Dancing
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hobbies" value="sketching">
+                            <span class="checkbox-custom"></span>
+                            Sketching
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hobbies" value="others">
+                            <span class="checkbox-custom"></span>
+                            Others
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Qualification Table -->
+                <div class="form-group">
+                    <label>Qualification</label>
+                    <div class="table-container">
+                        <table class="qualification-table">
+                            <thead>
+                                <tr>
+                                    <th>Sr. No.</th>
+                                    <th>Examination</th>
+                                    <th>Board</th>
+                                    <th>Percentage</th>
+                                    <th>Year of Passing</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>Class X</td>
+                                    <td><input type="text" name="board1"></td>
+                                    <td><input type="number" name="percentage1" min="0" max="100" step="0.01"></td>
+                                    <td><input type="number" name="year1" min="1990" max="2025"></td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>Class XII</td>
+                                    <td><input type="text" name="board2"></td>
+                                    <td><input type="number" name="percentage2" min="0" max="100" step="0.01"></td>
+                                    <td><input type="number" name="year2" min="1990" max="2025"></td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>Graduation</td>
+                                    <td><input type="text" name="board3"></td>
+                                    <td><input type="number" name="percentage3" min="0" max="100" step="0.01"></td>
+                                    <td><input type="number" name="year3" min="1990" max="2025"></td>
+                                </tr>
+                                <tr>
+                                    <td>4</td>
+                                    <td>Masters</td>
+                                    <td><input type="text" name="board4"></td>
+                                    <td><input type="number" name="percentage4" min="0" max="100" step="0.01"></td>
+                                    <td><input type="number" name="year4" min="1990" max="2025"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Courses Applied For -->
+                <div class="form-group">
+                    <label>Courses Applied For</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="course" value="bca">
+                            <span class="radio-custom"></span>
+                            BCA
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="course" value="bcom">
+                            <span class="radio-custom"></span>
+                            B.Com
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="course" value="bsc">
+                            <span class="radio-custom"></span>
+                            B.Sc
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="course" value="ba">
+                            <span class="radio-custom"></span>
+                            B.A
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Form Actions -->
+                <div class="form-actions">
+                    <button type="reset" class="btn btn-reset">Reset</button>
+                    <button type="submit" class="btn btn-submit">Submit</button>
+                </div>
+            </form>
+        </main>
+
+        <footer class="page-footer">
+            <h3>Professional Registration Form</h3>
+        </footer>
+    </div>
+</body>
+</html>
